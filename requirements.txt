@@ -1,0 +1,7 @@
+torch>=2.0
+torch-geometric>=2.4
+gymnasium>=0.29
+networkx>=3.0
+numpy>=1.24
+matplotlib>=3.7
+scipy>=1.10
